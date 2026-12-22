@@ -1,0 +1,14 @@
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\bin\Debug\net8.0\task 2 advanced C#.exe
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\bin\Debug\net8.0\task 2 advanced C#.deps.json
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\bin\Debug\net8.0\task 2 advanced C#.runtimeconfig.json
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\bin\Debug\net8.0\task 2 advanced C#.dll
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\bin\Debug\net8.0\task 2 advanced C#.pdb
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.AssemblyInfoInputs.cache
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.AssemblyInfo.cs
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.csproj.CoreCompileInputs.cache
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.dll
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\refint\task 2 advanced C#.dll
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.pdb
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\task 2 advanced C#.genruntimeconfig.cache
+C:\Users\A7md\source\repos\task 2 avenced C#\task 2 avenced C#\obj\Debug\net8.0\ref\task 2 advanced C#.dll
